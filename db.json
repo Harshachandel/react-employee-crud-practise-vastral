@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "email": "john@example.com",
+      "phone": "1234567891",
+      "image": "https://via.placeholder.com/100"
+    },
+    {
+      "id": "6c5f",
+      "name": "harsha chandel",
+      "email": "harshachandel2007@gmail.com",
+      "phone": "09537637489",
+      "image": "https://www.workthere.com/media/rgnhzyzd/_dsc8485.jpg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
